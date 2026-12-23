@@ -1,0 +1,52 @@
+[
+    {
+        "name": "iphone 17",
+        "price": "300",
+        "featured": "true",
+        "company": "apple"
+    },
+    {
+        "name": "iphone 15",
+        "price": "154",
+        "featured": "false",
+        "company": "apple"
+    },
+    {
+        "name": "iphone x",
+        "price": "175",
+        "featured": "false",
+        "company": "apple"
+    },
+    {
+        "name": "iphone 16",
+        "price": "250",
+        "featured": "false",
+        "company": "apple"
+    },
+    {
+        "name": "watch",
+        "price": "205",
+        "featured": "true",
+        "company": "apple"
+    },
+    {
+        "name": "s20",
+        "price": "405",
+        "company": "samsung"
+    },
+    {
+        "name": "dell gaming",
+        "price": "501",
+        "company": "dell"
+    },
+    {
+        "name": "mi20",
+        "price": "205",
+        "company": "mi"
+    },
+    {
+        "name": "s23",
+        "price": "550",
+        "company": "samsung"
+    }
+]

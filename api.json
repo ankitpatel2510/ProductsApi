@@ -1,0 +1,24 @@
+{
+  "id": "ankitid1",
+  "name":"",
+  "company": "",
+  "price":"",
+  "colors":[],
+  "description":"",
+  "category":"",
+  "shipping":"",
+  "stock":"",
+  "reviews":"",
+  "stars":"",
+  "image":[{}]
+},
+{
+     "id": "ankitid1",
+  "name":"",
+  "company": "",
+  "price":"",
+  "colors":[],
+  "image":"",
+   "description":"",
+  "category":"",
+}
